@@ -1,0 +1,12 @@
+.env
+.git
+__pycache__/
+*.pyc
+models/*.pt
+test_images/
+data/
+venv/
+.venv/
+README.md
+LICENSE
+packages.txt
